@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="13" viewBox="0 0 1100 13" aria-hidden="true">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .rule { stroke-dasharray: 1; animation: rule-in .8s ease-out both; }
+    }
+    @keyframes rule-in { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+  </style>
+  <path d="M0 6.5H1100" stroke="#a3afc8" stroke-opacity=".4"/>
+  <path class="rule" pathLength="1" d="M0 6.5H1100" stroke="#143bf2" stroke-width="1.6"/>
+</svg>

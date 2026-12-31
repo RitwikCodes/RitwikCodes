@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="510" viewBox="0 0 1100 510" role="img" aria-labelledby="title description">
+  <title id="title">Ritwik’s toolkit</title>
+  <desc id="description">Programming: Python, C, Java, JavaScript. Web: HTML, CSS, browser storage. Data: pandas, NumPy, Matplotlib. Electronics: Arduino, ultrasonic sensors, motor control.</desc>
+  <style>
+    .panel { fill: #172353; stroke: #6371af; }
+    .label { fill: #d0ff48; font-size: 20px; font-weight: 700; letter-spacing: 1.1px; }
+    .lead { fill: #fdfdfd; font-size: 38px; font-weight: 750; letter-spacing: -.6px; }
+    .detail { fill: #d7ddff; font-size: 26px; }
+    @media (prefers-reduced-motion: no-preference) {
+      .tile { animation: arrive .5s var(--delay,0s) ease-out both; }
+      .accent { stroke-dasharray: 1; animation: reveal .72s var(--delay,0s) ease-out both; }
+    }
+    @keyframes arrive { from { opacity: .58; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes reveal { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+  </style>
+  <rect width="1100" height="510" rx="18" fill="#111633"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <g class="tile">
+      <rect class="panel" x="26" y="25" width="514" height="220" rx="10"/>
+      <text class="label" x="51" y="73">PROGRAMMING</text>
+      <text class="lead" x="51" y="136">Python · C</text>
+      <text class="detail" x="51" y="184">Java · JavaScript</text>
+      <path class="accent" pathLength="1" d="M51 216h464" fill="none" stroke="#d0ff48" stroke-width="2"/>
+    </g>
+    <g class="tile" style="--delay:.08s">
+      <rect class="panel" x="560" y="25" width="514" height="220" rx="10"/>
+      <text class="label" x="585" y="73">WEB</text>
+      <text class="lead" x="585" y="136">HTML · CSS</text>
+      <text class="detail" x="585" y="184">Browser storage</text>
+      <path class="accent" pathLength="1" d="M585 216h464" fill="none" stroke="#ffd6df" stroke-width="2"/>
+    </g>
+    <g class="tile" style="--delay:.16s">
+      <rect class="panel" x="26" y="265" width="514" height="220" rx="10"/>
+      <text class="label" x="51" y="313">DATA</text>
+      <text class="lead" x="51" y="376">pandas · NumPy</text>
+      <text class="detail" x="51" y="424">Matplotlib</text>
+      <path class="accent" pathLength="1" d="M51 456h464" fill="none" stroke="#ffcf93" stroke-width="2"/>
+    </g>
+    <g class="tile" style="--delay:.24s">
+      <rect class="panel" x="560" y="265" width="514" height="220" rx="10"/>
+      <text class="label" x="585" y="313">ELECTRONICS</text>
+      <text class="lead" x="585" y="376">Arduino</text>
+      <text class="detail" x="585" y="424">Ultrasonic sensors · Motor control</text>
+      <path class="accent" pathLength="1" d="M585 456h464" fill="none" stroke="#c7eade" stroke-width="2"/>
+    </g>
+  </g>
+</svg>

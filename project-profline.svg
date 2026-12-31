@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 152" width="1100" height="152" role="img" aria-labelledby="title">
+<title id="title">ProfLine</title>
+<style>
+  @media (prefers-reduced-motion: no-preference) {
+    .copy { animation: enter .54s cubic-bezier(.2,.7,.25,1) both; }
+    .trace { stroke-dasharray: 1; animation: draw .88s .1s ease-out both; }
+  }
+  @keyframes enter { from { opacity: .45; transform: translateY(7px); } to { opacity: 1; transform: translateY(0); } }
+  @keyframes draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+</style>
+
+<rect width="1100" height="152" rx="13" fill="#111633"/>
+<path class="trace" pathLength="1" d="M748 45h221m-190 38h191m-160 38h159 M995 39v88" fill="none" stroke="#d0ff48" stroke-width="2" stroke-linecap="round"/>
+<g class="copy" font-family="Segoe UI, Arial, sans-serif" fill="#fdfdfd">
+  <text x="40" y="34" font-size="15" font-weight="700" letter-spacing="2">CAMPUS SOFTWARE</text>
+  <text x="37" y="107" font-size="79" font-weight="790" letter-spacing="-2">ProfLine</text>
+</g>
+</svg>

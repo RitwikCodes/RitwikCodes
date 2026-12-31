@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 152" width="1100" height="152" role="img" aria-labelledby="title">
+<title id="title">Fitroom</title>
+<style>
+  @media (prefers-reduced-motion: no-preference) {
+    .copy { animation: enter .54s cubic-bezier(.2,.7,.25,1) both; }
+    .trace { stroke-dasharray: 1; animation: draw .88s .1s ease-out both; }
+  }
+  @keyframes enter { from { opacity: .45; transform: translateY(7px); } to { opacity: 1; transform: translateY(0); } }
+  @keyframes draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+</style>
+
+<rect width="1100" height="152" rx="13" fill="#ffd6df"/>
+<path class="trace" pathLength="1" d="M732 109c28-93 85-93 114 0s87 93 116 0 67-74 99-15" fill="none" stroke="#942e55" stroke-width="2" stroke-linecap="round"/>
+<g class="copy" font-family="Segoe UI, Arial, sans-serif" fill="#411a2b">
+  <text x="40" y="34" font-size="15" font-weight="700" letter-spacing="2">WARDROBE RULES</text>
+  <text x="37" y="107" font-size="79" font-weight="790" letter-spacing="-2">Fitroom</text>
+</g>
+</svg>
