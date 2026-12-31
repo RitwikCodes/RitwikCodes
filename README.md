@@ -1,68 +1,55 @@
-[![Ritwik · Computer science student in New Delhi, India](./desktop.svg)](https://ritwikcodes.github.io/portfolio/)
+[![Ritwik · Computer science student at South Asian University, New Delhi](./profile-banner.svg)](https://ritwikcodes.github.io/portfolio/)
 
-<p align="center">
-  <b><a href="https://ritwikcodes.github.io/portfolio/">Portfolio</a></b> &nbsp; · &nbsp;
-  <a href="https://ritwikcodes.github.io/portfolio/resume.html">Résumé</a> &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/ritwik-1b1032441/">LinkedIn</a> &nbsp; · &nbsp;
-  <a href="https://ritwikcodes.github.io/portfolio/#contact">Contact</a>
-</p>
+[Portfolio](https://ritwikcodes.github.io/portfolio/) · [Résumé](https://ritwikcodes.github.io/portfolio/resume.html) · [LinkedIn](https://www.linkedin.com/in/ritwik-1b1032441/) · [Contact](https://ritwikcodes.github.io/portfolio/#contact)
 
-## Hey, I’m Ritwik 👋
+When I was eight, I strapped a bicycle speedometer onto an RC car to see how fast it could go. I’m still like that with things I don’t understand. These days, it’s usually a campus project, an Arduino, or a wardrobe full of clothes I still can’t decide between.
 
-I study computer science at **South Asian University**. When I was eight, I attached a bicycle speedometer to a remote-controlled car to test an idea. These days I’m usually building something for campus, tinkering with an Arduino or trying to get my computer to pick an outfit for me.
+I study computer science at **South Asian University**. Right now I’m working on connecting ProfLine to a database so students and lecturers can follow the same request from different devices.
 
-**What I’m learning** · I’m still learning new programming languages by building small projects. My next challenge is to connect ProfLine to a database so a student and a lecturer can follow the same request from different devices.
+## Projects
 
-## 🕹️ Pick a project
+![](./profile-rule.svg)
 
-### ProfLine
+### ![ProfLine](./project-profline.svg)
+
 *Is my professor free, or am I about to walk across campus for nothing?*
 
-Check office hours and queues, send a question, then switch to the faculty view to answer it. The prototype uses sample data and stores changes in your browser.
+I built ProfLine to check office hours before leaving for campus. The demo also lets students ask a question and follow the reply. It uses sample data and saves changes in the browser.
 
-`HTML` `CSS` `JavaScript` `localStorage`  
-**[Try ProfLine](https://ritwikcodes.github.io/FWD.023/)** · [View code](https://github.com/RitwikCodes/FWD.023)
+[Try ProfLine](https://ritwikcodes.github.io/FWD.023/) · [Source code](https://github.com/RitwikCodes/FWD.023)
 
-### Fitroom
-*What can I wear today with the clothes I already own?*
+### ![Fitroom](./project-fitroom.svg)
 
-I wrote a set of rules that ranks outfits by colour, clothing type and dress code. Add a piece from your wardrobe and see how the suggestions change.
+*What can I wear with the clothes I already own?*
 
-`JavaScript` `CSS` `localStorage`  
-**[Open Fitroom](https://ritwikcodes.github.io/Fitroom/)** · [View code](https://github.com/RitwikCodes/Fitroom)
+I wrote rules that rank outfits by colour, clothing type, and dress code. Add a piece to the wardrobe and see how the results change.
 
-### Blood Donation Management System
+[Open Fitroom](https://ritwikcodes.github.io/Fitroom/) · [Source code](https://github.com/RitwikCodes/Fitroom)
+
+### ![Blood Donation Management System](./project-bloodline.svg)
+
 *Which blood centre should someone call first?*
 
-I used sample data to rank centres by available units of a requested blood group. The project also covers donor registration, camp scheduling and charts showing how demand varies by location.
+I used sample data to rank centres by available units of a requested blood group. The project also covers donor registration, camp scheduling, and charts of demand by location.
 
-`Python` `pandas` `NumPy` `Matplotlib`  
-**[Explore the project](https://ritwikcodes.github.io/portfolio/#bdms)**
+[![Open the Blood Donation Management System website](./open-bloodline.svg)](https://ritwikcodes.github.io/blood-donation-management-system/)
 
+[Project details](https://ritwikcodes.github.io/portfolio/#bdms) · [Source code](https://github.com/RitwikCodes/blood-donation-management-system)
 
-## 🧰 My toolkit
+## My toolkit
 
-| Area | What I use |
-| --- | --- |
-| Programming | Python, C, Java, JavaScript |
-| Web | HTML, CSS, browser storage |
-| Data | pandas, NumPy, Matplotlib |
-| Electronics | Arduino, ultrasonic sensors, motor control |
+![Programming: Python, C, Java, JavaScript. Web: HTML, CSS, browser storage. Data: pandas, NumPy, Matplotlib. Electronics: Arduino, ultrasonic sensors, motor control.](./toolkit.svg)
 
-## 📊 GitHub stats
+![](./profile-rule.svg)
 
-[![Contribution totals, streaks, public repos, stars, pull requests, issues and language usage](./stats.svg)](https://github.com/RitwikCodes?tab=repositories)
+**Off screen** I like exploring new places with a camera, cooking, and performing on stage.
 
-<sub>Streaks use consecutive active days in the period shown. Repository and language totals exclude forks. Pull requests and issues count public work I’ve opened.</sub>
+## GitHub stats
+
+[![GitHub stats snapshot as of 31 December 2026, including contributions, streaks, repos, stars, pull requests, issues, and language usage](./github-stats.svg)](https://github.com/RitwikCodes?tab=repositories)
 
 ### Contribution activity
 
-[![Recent daily GitHub contributions](./contributions.svg)](https://github.com/RitwikCodes?tab=overview)
+[![Daily GitHub contribution activity from 30 August to 31 December 2026](./contributions.svg)](https://github.com/RitwikCodes?tab=overview)
 
-[See my current activity on GitHub](https://github.com/RitwikCodes?tab=overview)
-
-**Off screen** · I love exploring new places with a camera, cooking and performing on stage.
-
-![A pixel train crossing the city at night](./night.svg)
-
-
+The cards above are dated snapshots. [See my current activity on GitHub](https://github.com/RitwikCodes?tab=overview).
