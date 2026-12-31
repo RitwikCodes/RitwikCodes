@@ -39,12 +39,6 @@ I used sample data to rank centres by available units of a requested blood group
 `Python` `pandas` `NumPy` `Matplotlib`  
 **[Explore the project](https://ritwikcodes.github.io/portfolio/#bdms)**
 
-## 🏆 A few milestones
-
-- **Indian patent** · I’m the inventor of a [rear-facing speed display](https://ritwikcodes.github.io/portfolio/invention.html) that lets the driver behind a vehicle see its speed.
-- **2017** · Received the Dr. A. P. J. Abdul Kalam IGNITE Award for that idea.
-- **2020** · Our team placed second in the Thinker category at IIT Delhi’s Social Innovation Challenge 2.0.
-- **2021** · Received district-level recognition through INSPIRE–MANAK.
 
 ## 🧰 My toolkit
 
