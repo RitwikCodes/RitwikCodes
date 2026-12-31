@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="184" height="56" viewBox="0 0 184 56" role="img" aria-labelledby="title">
+<title id="title">Source code</title>
+<style>
+@media (prefers-reduced-motion: no-preference) {
+  .icon { animation: settle .42s ease-out both; }
+}
+@keyframes settle { from { transform: translateX(-4px); opacity: .55; } to { transform: translateX(0); opacity: 1; } }
+</style>
+<rect x=".5" y=".5" width="183" height="55" rx="8" fill="#f3f6ff" stroke="#cad2e7"/>
+<text x="14" y="34" fill="#172353" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700">Source code</text>
+<g transform="translate(151 18)"><path class="icon" d="M6 6l-4 4 4 4m8-8 4 4-4 4m-3-10L9 16" fill="none" stroke="#172353" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg>

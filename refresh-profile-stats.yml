@@ -1,0 +1,43 @@
+name: Refresh profile stats
+
+on:
+  schedule:
+    - cron: '23 3 * * *'
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/refresh-profile-stats.yml'
+      - '.github/scripts/refresh_profile_stats.py'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-profile-stats-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - name: Check out the profile repository
+        uses: actions/checkout@v4
+
+      - name: Fetch public GitHub data and render the cards
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 .github/scripts/refresh_profile_stats.py
+
+      - name: Publish changed cards
+        run: |
+          git add -- github-stats.svg contributions.svg
+          if git diff --cached --quiet; then
+            echo "The cards are already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh GitHub profile stats"
+          git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"

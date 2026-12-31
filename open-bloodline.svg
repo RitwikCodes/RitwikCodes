@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="240" height="44" viewBox="0 0 240 44" role="img" aria-labelledby="title">
-  <title id="title">Open the live site</title>
-  <style>
-    @media (prefers-reduced-motion: no-preference) {
-      .arrow { animation: slide .6s cubic-bezier(.2,.8,.2,1) both; }
-    }
-    @keyframes slide { from { opacity: .45; transform: translateX(-7px); } to { opacity: 1; transform: translateX(0); } }
-  </style>
-  <rect width="240" height="44" rx="7" fill="#d0ff48"/>
-  <text x="14" y="28" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="650" fill="#111634">Open the live site</text>
-  <path class="arrow" d="M205 27 217 15m-9 0h9v9" fill="none" stroke="#111634" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="184" height="56" viewBox="0 0 184 56" role="img" aria-labelledby="title">
+<title id="title">Open live site</title>
+<style>
+@media (prefers-reduced-motion: no-preference) {
+  .icon { animation: settle .42s ease-out both; }
+}
+@keyframes settle { from { transform: translateX(-4px); opacity: .55; } to { transform: translateX(0); opacity: 1; } }
+</style>
+<rect x=".5" y=".5" width="183" height="55" rx="8" fill="#d0ff48" stroke="#d0ff48"/>
+<text x="14" y="34" fill="#111634" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700">Open live site</text>
+<g transform="translate(151 18)"><path class="icon" d="M5 15 15 5M6 5h9v9" fill="none" stroke="#111634" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></g>
 </svg>

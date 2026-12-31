@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="184" height="56" viewBox="0 0 184 56" role="img" aria-labelledby="title">
+<title id="title">Try ProfLine</title>
+<style>
+@media (prefers-reduced-motion: no-preference) {
+  .icon { animation: settle .42s ease-out both; }
+}
+@keyframes settle { from { transform: translateX(-4px); opacity: .55; } to { transform: translateX(0); opacity: 1; } }
+</style>
+<rect x=".5" y=".5" width="183" height="55" rx="8" fill="#d0ff48" stroke="#d0ff48"/>
+<text x="14" y="34" fill="#111634" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700">Try ProfLine</text>
+<g transform="translate(151 18)"><path class="icon" d="M5 15 15 5M6 5h9v9" fill="none" stroke="#111634" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg>
